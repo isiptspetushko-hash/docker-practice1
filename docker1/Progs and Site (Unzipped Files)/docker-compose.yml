@@ -1,0 +1,36 @@
+services:
+  calc-java:
+    build: ./calc-java
+    image: progs-calc-java
+    stdin_open: true
+    tty: true
+
+  game-java:
+    build: ./game-java
+    image: progs-game-java
+    stdin_open: true
+    tty: true
+
+  calc-py:
+    build: ./calc-py
+    image: progs-calc-py
+    stdin_open: true
+    tty: true
+
+  rpsgame-py:
+    build: ./rpsgame-py
+    image: progs-rpsgame-py
+    stdin_open: true
+    tty: true
+
+  dart-calc:
+    build: ./dart-calc
+    image: progs-dart-calc
+    stdin_open: true
+    tty: true
+
+  site:
+    build: ./site
+    image: progs-site
+    ports:
+      - "8080:80"
